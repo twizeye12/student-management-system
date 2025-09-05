@@ -1,0 +1,13 @@
+2025-09-05 18:57:43.290293 - Rita2025 - Logged in
+2025-09-05 19:01:54.393880 - Rita2025 - Logged in
+2025-09-05 19:03:01.265625 - Rita2025 - Logged in
+2025-09-05 19:04:45.186911 - Rita2025 - Logged in
+2025-09-05 19:11:04.907965 - Rita2025 - Logged in
+2025-09-05 19:11:40.115033 - Rita2025 - Logged in
+2025-09-05 19:15:18.259382 - Rita2025 - Logged in
+2025-09-05 19:15:34.319888 - Rita2025 - Added student 123
+2025-09-05 19:15:59.704552 - Rita2025 - Added student 125
+2025-09-05 19:17:37.583284 - Rita2025 - Added student 112
+2025-09-05 19:17:55.519824 - Rita2025 - Added student Mugabe Robert 
+2025-09-05 19:18:43.422044 - Rita2025 - Deleted student Mugabe Robert 
+2025-09-05 19:20:48.637090 - Rita2025 - Logged in
